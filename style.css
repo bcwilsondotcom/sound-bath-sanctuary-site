@@ -10,3 +10,14 @@ h2 { font-size: 21px; margin: 36px 0 8px; }
 .lede { color: var(--muted); font-size: 20px; margin: 0 0 32px; }
 a { color: var(--accent); }
 footer { margin-top: 64px; color: var(--muted); font-size: 14px; }
+.landscape { display:block; width:100%; height:auto; margin:28px 0; border-radius:16px; }
+a { overflow-wrap:anywhere; text-underline-offset:.18em; }
+a:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+nav { flex-wrap:wrap; align-items:center; }
+nav a { display:inline-flex; align-items:center; min-height:44px; }
+nav a:hover, nav a:focus-visible { text-decoration:underline; }
+@media (max-width:520px) {
+  main { padding:20px 20px 48px; }
+  nav { margin-bottom:30px; gap:0 18px; }
+  h1 { font-size:clamp(2rem,8vw,2.5rem); text-wrap:balance; }
+}
